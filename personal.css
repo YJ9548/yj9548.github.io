@@ -1,0 +1,48 @@
+[hidden]{display:none!important}
+#hero nav{flex-wrap:wrap}
+#hero main .row{gap:10px 15px}
+#hero form input{font-size:clamp(11px,1.05vw,15px)}
+#education>h2,#education>.edIntro{text-align:right}
+#experience{margin-bottom:6vw}
+#experience h2{margin-bottom:3vw;text-align:left}
+#experience .letters{font:1.1em Space;letter-spacing:.12em}
+#experience .study{border-bottom:1px solid #b6d1ff35}
+#bulletins{margin-top:22px;border-left:1px solid #ffe9ae77;padding-left:16px}
+#bulletins small,#editor{color:#fff9df}
+#updates p{font:14px/1.5 Space;margin:6px 0;overflow-wrap:anywhere;white-space:pre-wrap}
+#editor,#notice,#updates button{margin-top:12px;font-size:12px;color:#b6c9e7}
+#updates button{margin-left:10px}
+#hero #postNews{display:block;padding:12px;margin-top:8px;font-size:12px;color:#bed2ed}
+#postNews textarea{width:100%;background:none;color:white;font:14px Space;border:0;min-height:70px;resize:vertical}
+#postNews div{display:flex;align-items:center;justify-content:space-between}
+#postNews button{font-size:14px;padding:0 16px}
+@media(max-width:700px){#hero header{height:auto;padding:18px 0;flex-direction:column;gap:14px}#hero nav{justify-content:center;gap:10px 16px}#hero nav a{font-size:11px}}
+@media(max-width:430px){#hero main form{padding-left:8px;gap:4px}#hero main form input{font-size:10px;letter-spacing:-.25px}}
+@media(min-width:701px) and (max-width:1050px){#hero nav{gap:1.5vw}#hero nav a{font-size:1.15vw}}
+#next .futureStage{padding-bottom:12px}
+#cv{min-height:0}
+#cv .bio17 a{white-space:nowrap}
+@media(min-width:801px){
+ #cv{padding-block:clamp(60px,7vw,114px) clamp(84px,10vw,174px)}
+ #cv .well17{position:absolute;left:0;top:50%;width:49%;margin:0;translate:-4% -50%;mask-image:linear-gradient(transparent,#000 17% 83%,transparent)}
+ #cv .bio17{grid-column:2}
+}
+@media(max-width:800px){#cv .well17{margin-top:-9%}}
+@media(min-width:801px){
+ #cv .well17{width:min(49%,740px);left:23%;translate:-50% -50%}
+ #cv:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#020611,transparent 10% 90%,#020611)}
+}
+
+#hero #reply{font:400 11px/1.8 Space,ui-monospace,monospace;max-width:86ch;letter-spacing:.02em}
+#hero #reply :is(small,p,a,button){font:inherit;letter-spacing:inherit}
+#hero #reply small{letter-spacing:.11em;text-transform:uppercase}
+#hero #reply p{margin:8px 0 6px;text-wrap:pretty}
+#hero #reply a{display:inline-block;letter-spacing:.045em;padding:5px 0}
+#hero #reply a:hover{text-decoration:underline;text-underline-offset:4px}
+#hero #reply button{width:32px;height:32px;margin:-6px -6px 0 0;line-height:1}
+@media(max-width:850px){#hero #reply{font-size:12px}#hero #answerArea #reply button{top:16px}}
+
+#reply .missionGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 6px;align-items:center;text-align:center;margin:18px 0;max-width:520px;font:11px/1.4 Space,monospace;color:#eef2fc}
+.missionGrid span:nth-child(-n+3){color:#aeb9cd}
+.missionGrid b{color:var(--ink);border:1px solid currentColor;font-weight:400;padding:7px 1px;border-radius:5px;align-self:stretch;display:grid;place-items:center}
+@media(max-width:600px){#reply .missionGrid{font-size:clamp(10px,2.85vw,12px);gap:8px 4px}}

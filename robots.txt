@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /gallery.json
+Disallow: /news.json
+Disallow: /Yu_Jiang_CV_
